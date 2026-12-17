@@ -1,0 +1,9 @@
+{
+  "name": "pny-studio",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node tests/persistence.mjs && node tests/status.mjs",
+    "build": "bash scripts/build.sh && node scripts/validate-artifact.mjs"
+  }
+}
